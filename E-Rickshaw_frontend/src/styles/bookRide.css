@@ -1,0 +1,82 @@
+.bookride-page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f4f6f8, #e5eaee);
+  padding: 20px;
+}
+
+.bookride-card {
+  background: #ffffff;
+  width: 100%;
+  max-width: 460px;
+  padding: 40px;
+  border-radius: 16px;
+  box-shadow: 0 25px 40px rgba(0, 0, 0, 0.12);
+}
+
+.bookride-card h1 {
+  margin-bottom: 8px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.subtitle {
+  text-align: center;
+  color: #666;
+  margin-bottom: 30px;
+}
+
+/* Inputs */
+.input-group {
+  margin-bottom: 18px;
+}
+
+.input-group label {
+  display: block;
+  font-size: 14px;
+  margin-bottom: 6px;
+  color: #444;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 12px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 15px;
+}
+
+.input-group input:focus {
+  border-color: #264653;
+  outline: none;
+}
+
+/* Button */
+.bookride-card button {
+  width: 100%;
+  padding: 14px;
+  background: #264653;
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: background 0.2s ease;
+}
+
+.bookride-card button:hover {
+  background: #1e3d4c;
+}
+
+.bookride-card button:disabled {
+  background: #9ca3af;
+  cursor: not-allowed;
+}
+
+.message {
+  text-align: center;
+  margin-top: 15px;
+  font-weight: 500;
+}
